@@ -1,3 +1,6 @@
+* Make it easier to set "Subtract breaks" from the Timesheet page
+  * "Subtract breaks" option modifies how the Timesheet is assembled for the given user. If it is set, then the timestamps for the time of leave column will be earlier than the real timestamps, because the system subtracts the length of the Pause tasks from it.
+  * This is important, so please add a helpful message with a link to the Timesheet page (/report/timesheet) that navigates the user to the Profile page (/user_mgt/edit) where the "Subtract Breaks" option can be toggled. The message should be specified in the localization.
 * 168 hour timesheet view for habit tracking
   * For more info see: http://lauravanderkam.com/books/168-hours/manage-your-time/
 * Emoji support
